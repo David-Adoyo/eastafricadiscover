@@ -14,3 +14,5 @@ Structure and interaction patterns were studied from Mammut Local Adventure (loc
 | Big tagline footer with arrow-link columns | `SiteFooter` |
 
 Palette (masterplan): sand #EDE6DA, ivory #FAF7F2, charcoal #1E1C1A, acacia #2F4A3A, teal #1F5560, ochre #B9672F (+ ochre-deep #94501F for text contrast).
+
+Typography: Playfair Display (headings, italic emphasis) + Source Sans 3 (body, UI), chosen by the owner.

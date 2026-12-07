@@ -3,7 +3,7 @@
 ## 2026-12-07 — Phase 1 build (preview)
 
 ### Added
-- Next.js 16 App Router site (Cache Components, trailing slashes), Tailwind v4 tokens from the masterplan palette, self-hosted Fraunces + Inter Tight.
+- Next.js 16 App Router site (Cache Components, trailing slashes), Tailwind v4 tokens from the masterplan palette, self-hosted fonts.
 - Data-driven content registry rendered by one catch-all route: 5 market pages, 31 destination pages, safari/gorilla/Kilimanjaro/beach hubs, guides, travel-info, celebrate and about sections (83 content pages, 106 routes in total).
 - Dated fact registry (official / reported) with freshness windows; fact cards show status, last-checked date and "recheck due".
 - Quality gate per page (word minimums, ≥2 official/authoritative sources, editor sign-off, first-hand contributor, licensed images, freshness, CTA). Pages are `noindex` unless `SITE_INDEXING_ENABLED=true` **and** the gate passes; sitemap lists only indexable pages; robots disallows everything while indexing is off.
@@ -16,3 +16,4 @@
 
 ### Changed
 - Illustrated SVG landscape plates replaced with 10 photographic scenes generated in Figma (`public/images/scenes/*.webp`), at the owner's request.
+- Typography changed from Fraunces + Inter Tight to **Playfair Display** (display/headings) + **Source Sans 3** (body), both SIL OFL, self-hosted via Fontsource.

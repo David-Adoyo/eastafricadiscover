@@ -13,8 +13,8 @@
   --color-ochre-deep: #94501f;
   --color-line: #d9d0c1;
 
-  --font-display: "Fraunces Variable", "Iowan Old Style", Georgia, serif;
-  --font-sans: "Inter Tight Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Playfair Display Variable", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3 Variable", "Source Sans 3", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --ease-reveal: cubic-bezier(0.2, 0.7, 0.1, 1);
 }
@@ -32,7 +32,6 @@ body {
   background: var(--color-ivory);
   color: var(--color-charcoal);
   font-family: var(--font-sans);
-  font-feature-settings: "ss01", "cv11";
   text-rendering: optimizeLegibility;
 }
 
@@ -49,15 +48,14 @@ body {
 /* Display typography — big, tight, with italic emphasis words */
 .display {
   font-family: var(--font-display);
-  font-optical-sizing: auto;
-  font-weight: 380;
-  letter-spacing: -0.035em;
-  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
 }
 .display em,
 .display i {
   font-style: italic;
-  font-weight: 340;
+  font-weight: 400;
 }
 
 .eyebrow {
