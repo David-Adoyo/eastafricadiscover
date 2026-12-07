@@ -13,8 +13,8 @@
   --color-ochre-deep: #94501f;
   --color-line: #d9d0c1;
 
-  --font-display: "Playfair Display Variable", "Playfair Display", Georgia, "Times New Roman", serif;
-  --font-sans: "Source Sans 3 Variable", "Source Sans 3", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans Variable", "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --ease-reveal: cubic-bezier(0.2, 0.7, 0.1, 1);
 }
@@ -49,8 +49,8 @@ body {
 .display {
   font-family: var(--font-display);
   font-weight: 400;
-  letter-spacing: -0.02em;
-  line-height: 1.02;
+  letter-spacing: -0.015em;
+  line-height: 1.04;
 }
 .display em,
 .display i {

@@ -16,4 +16,4 @@
 
 ### Changed
 - Illustrated SVG landscape plates replaced with 10 photographic scenes generated in Figma (`public/images/scenes/*.webp`), at the owner's request.
-- Typography changed from Fraunces + Inter Tight to **Playfair Display** (display/headings) + **Source Sans 3** (body), both SIL OFL, self-hosted via Fontsource.
+- Typography: **DM Serif Display** (headings, italic emphasis) + **DM Sans** (body, UI, page intros), both SIL OFL, self-hosted via Fontsource. Chosen by the owner from previewed options (earlier trial: Playfair Display + Source Sans 3).

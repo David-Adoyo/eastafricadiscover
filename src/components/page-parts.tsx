@@ -46,7 +46,7 @@ export function PageHero({ page }: { page: ContentPage }) {
         </Container>
       </ParallaxScene>
       <Container className="grid gap-10 py-14 lg:grid-cols-12 lg:py-20">
-        <p className="display text-2xl leading-snug sm:text-3xl lg:col-span-8 lg:text-[2.6rem]">{page.standfirst}</p>
+        <p className="text-xl font-light leading-relaxed sm:text-2xl lg:col-span-8 lg:text-[1.75rem] lg:leading-[1.5]">{page.standfirst}</p>
         <div className="lg:col-span-4">
           <EditorialStatus page={page} />
         </div>
