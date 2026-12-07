@@ -29,7 +29,7 @@ export default async function ExpertPage({ params }: PageProps<"/experts/[slug]"
         <SampleBanner />
       </div>
       <section className="relative isolate overflow-hidden bg-charcoal pt-16 pb-14 text-ivory">
-        <Landscape variant="savannah" className="absolute inset-0 -z-10 h-full w-full opacity-50" />
+        <Landscape variant="savannah" className="absolute inset-0 -z-10 h-full w-full opacity-75" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-charcoal to-charcoal/30" />
         <Container>
           <p className="eyebrow text-ivory/80">Local expert · {p.markets.join(" & ")}</p>
@@ -64,7 +64,7 @@ export default async function ExpertPage({ params }: PageProps<"/experts/[slug]"
                 {listings.map((l) => (
                   <li key={l.slug}>
                     <Link href={`/${l.kind === "trip" ? "trips" : "experiences"}/${l.slug}/`} className="group block overflow-hidden rounded-2xl border border-line">
-                      <Landscape variant={l.landscape} className="aspect-[4/3] w-full transition-transform duration-700 group-hover:scale-105" />
+                      <Landscape variant={l.landscape} sizes="(min-width: 640px) 33vw, 100vw" className="aspect-[4/3] w-full transition-transform duration-700 group-hover:scale-105" />
                       <div className="p-4">
                         <p className="eyebrow text-ink-soft">{l.kind} · {l.duration}</p>
                         <p className="mt-1 font-semibold">{l.title}</p>

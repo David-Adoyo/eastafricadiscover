@@ -34,7 +34,7 @@ export function Mosaic({ items }: { items: MosaicItem[] }) {
       : `w-full md:w-[72%] aspect-[4/5] ${side === "l" ? "md:ml-auto" : ""}`;
     const inner = (
       <>
-        <Landscape variant={it.landscape} seed={i * 11 + 3} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] ease-[var(--ease-reveal)] group-hover:scale-[1.04]" />
+        <Landscape variant={it.landscape} sizes="(min-width: 768px) 50vw, 100vw" seed={i * 11 + 3} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] ease-[var(--ease-reveal)] group-hover:scale-[1.04]" />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal/75 via-charcoal/10 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 p-6 text-ivory sm:p-8">
           <p className="flex items-baseline gap-3">

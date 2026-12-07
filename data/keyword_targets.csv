@@ -1,0 +1,84 @@
+path,kind,market,primary_keyword,priority,words,gate
+/kenya/,market,kenya,kenya safari,P1,454,fail
+/tanzania/,market,tanzania,tanzania safari,P1,305,fail
+/zanzibar/,market,zanzibar,zanzibar,P1,293,fail
+/uganda/,market,uganda,uganda safari,P1,200,fail
+/rwanda/,market,rwanda,rwanda gorilla trekking,P1,171,fail
+/kenya/maasai-mara/,destination,kenya,maasai mara,P1,801,fail
+/kenya/amboseli/,destination,kenya,amboseli national park,P1,514,fail
+/kenya/laikipia/,destination,kenya,laikipia safari,P1,430,fail
+/kenya/ol-pejeta/,destination,kenya,ol pejeta conservancy,P1,357,fail
+/kenya/samburu/,destination,kenya,samburu national reserve,P1,383,fail
+/kenya/lake-nakuru/,destination,kenya,lake nakuru,P1,264,fail
+/kenya/lake-naivasha/,destination,kenya,lake naivasha,P1,289,fail
+/kenya/nairobi/,destination,kenya,things to do in nairobi,P1,329,fail
+/kenya/diani-beach/,destination,kenya,diani beach,P1,330,fail
+/kenya/lamu/,destination,kenya,lamu kenya,P1,306,fail
+/kenya/watamu/,destination,kenya,watamu kenya,P1,229,fail
+/tanzania/serengeti/,destination,tanzania,serengeti national park,P1,586,fail
+/tanzania/ngorongoro-crater/,destination,tanzania,ngorongoro crater,P1,382,fail
+/tanzania/tarangire/,destination,tanzania,tarangire national park,P1,277,fail
+/tanzania/lake-manyara/,destination,tanzania,lake manyara national park,P1,260,fail
+/tanzania/arusha/,destination,tanzania,arusha tanzania,P1,224,fail
+/zanzibar/stone-town/,destination,zanzibar,stone town zanzibar,P1,485,fail
+/zanzibar/nungwi-and-kendwa/,destination,zanzibar,nungwi beach,P1,317,fail
+/zanzibar/paje-and-jambiani/,destination,zanzibar,paje zanzibar,P1,317,fail
+/zanzibar/matemwe-and-mnemba/,destination,zanzibar,mnemba island,P1,294,fail
+/zanzibar/jozani-forest/,destination,zanzibar,jozani forest,P1,190,fail
+/zanzibar/things-to-do/,destination,zanzibar,things to do in zanzibar,P1,433,fail
+/zanzibar/where-to-stay/,destination,zanzibar,zanzibar resorts,P1,364,fail
+/uganda/bwindi/,destination,uganda,bwindi impenetrable national park,P1,488,fail
+/uganda/queen-elizabeth/,destination,uganda,queen elizabeth national park,P1,285,fail
+/uganda/kibale/,destination,uganda,kibale national park,P1,292,fail
+/uganda/murchison-falls/,destination,uganda,murchison falls,P1,293,fail
+/rwanda/volcanoes-national-park/,destination,rwanda,volcanoes national park rwanda,P1,396,fail
+/rwanda/kigali/,destination,rwanda,things to do in kigali,P1,249,fail
+/rwanda/akagera/,destination,rwanda,akagera national park,P1,242,fail
+/rwanda/nyungwe/,destination,rwanda,nyungwe national park,P1,306,fail
+/safaris/,hub,,african safari,,264,fail
+/safaris/kenya/,hub,kenya,kenya safari packages,,187,fail
+/safaris/tanzania/,hub,tanzania,tanzania safari packages,,168,fail
+/safaris/uganda/,hub,uganda,uganda safari,,124,fail
+/safaris/rwanda/,hub,rwanda,rwanda safari,,128,fail
+/safaris/kenya-and-tanzania/,hub,,kenya and tanzania safari,,181,fail
+/safaris/luxury/,hub,,luxury african safari,,184,fail
+/safaris/private/,hub,,private safari,,132,fail
+/safaris/family/,hub,,family safari africa,,181,fail
+/safaris/honeymoon/,hub,,safari honeymoon,,140,fail
+/great-migration/,pillar,,great migration,P1,579,fail
+/gorilla-trekking/,pillar,,gorilla trekking,P1,272,fail
+/gorilla-trekking/rwanda/,hub,rwanda,gorilla trekking rwanda,P1,83,fail
+/gorilla-trekking/uganda/,hub,uganda,gorilla trekking uganda,P1,78,fail
+/gorilla-trekking/permits/,travel-info,,gorilla trekking permit,P1,73,fail
+/chimpanzee-trekking/,pillar,,chimpanzee trekking,P2,72,fail
+/kilimanjaro/,pillar,tanzania,climb kilimanjaro,P1,235,fail
+/kilimanjaro/cost/,guide,tanzania,kilimanjaro trek cost,P1,155,fail
+/beach-holidays/,hub,,east africa beach holidays,P1,61,fail
+/guides/safari-cost/,guide,,how much does an african safari cost,P1,339,fail
+/guides/safari-cost/kenya/,guide,kenya,kenya safari cost,P1,165,fail
+/guides/best-time-to-visit-kenya/,guide,kenya,best time to visit kenya,P1,124,fail
+/guides/best-time-to-visit-tanzania/,guide,tanzania,best time to visit tanzania,P1,106,fail
+/guides/kenya-vs-tanzania-safari/,guide,,kenya vs tanzania safari,P1,258,fail
+/guides/rwanda-vs-uganda-gorilla-trekking/,guide,,rwanda vs uganda gorilla trekking,P2,106,fail
+/guides/what-to-pack-for-safari/,guide,,what to pack for safari,P2,120,fail
+/guides/first-safari/,guide,,first safari,P2,130,fail
+/travel-info/kenya/entry-requirements/,travel-info,kenya,kenya visa,P1,103,fail
+/travel-info/kenya/eta/,travel-info,kenya,kenya eta,P1,121,fail
+/travel-info/tanzania/entry-requirements/,travel-info,tanzania,tanzania visa,P1,104,fail
+/travel-info/zanzibar/entry-requirements/,travel-info,zanzibar,zanzibar visa,P1,95,fail
+/travel-info/uganda/entry-requirements/,travel-info,uganda,uganda visa,P1,98,fail
+/travel-info/rwanda/entry-requirements/,travel-info,rwanda,rwanda visa,P1,84,fail
+/travel-info/east-africa-tourist-visa/,travel-info,,east africa tourist visa,P1,134,fail
+/celebrate/,index,,safari honeymoon,P1,115,fail
+/celebrate/honeymoons/,celebrate,,safari honeymoon,P2,140,fail
+/celebrate/proposals/,celebrate,,safari proposal,P2,128,fail
+/celebrate/weddings/,celebrate,,destination wedding kenya,P2,139,fail
+/celebrate/milestones/,celebrate,,anniversary safari,P2,117,fail
+/celebrate/family-reunions/,celebrate,,family reunion safari,P2,115,fail
+/about/,about,,,,129,fail
+/about/how-we-vet-providers/,about,,,,160,fail
+/about/editorial-standards/,about,,,,152,fail
+/about/how-we-make-money/,about,,,,94,fail
+/about/responsible-travel/,about,,,,94,fail
+/guides/,index,,,,16,fail
+/travel-info/,index,,,,25,fail

@@ -5,7 +5,7 @@ import { Button, Container } from "@/components/ui";
 export default function NotFound() {
   return (
     <section className="relative isolate min-h-[80vh] overflow-hidden bg-charcoal pt-40 pb-24 text-ivory">
-      <Landscape variant="dunes" className="absolute inset-0 -z-10 h-full w-full opacity-50" />
+      <Landscape variant="dunes" className="absolute inset-0 -z-10 h-full w-full opacity-75" />
       <Container>
         <p className="eyebrow text-ivory/80">404</p>
         <h1 className="display mt-4 max-w-3xl text-5xl sm:text-7xl">

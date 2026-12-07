@@ -61,7 +61,7 @@ export function TurnBand({ heading, emphasis, tiles }: { heading: string; emphas
             >
               {t.tone === "image" && t.landscape && (
                 <>
-                  <Landscape variant={t.landscape} seed={i * 5 + 2} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] group-hover:scale-105" />
+                  <Landscape variant={t.landscape} sizes="(min-width: 1024px) 33vw, 100vw" seed={i * 5 + 2} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] group-hover:scale-105" />
                   <div className="absolute inset-0 bg-gradient-to-b from-charcoal/60 via-charcoal/10 to-charcoal/60" />
                 </>
               )}
@@ -87,7 +87,7 @@ export function Triptych({ cards }: { cards: [TriptychCard, TriptychCard, Tripty
     <div className="grid gap-6 sm:grid-cols-3 lg:gap-10">
       {cards.map((c, i) => (
         <Link key={c.href} href={c.href} className={`group relative block aspect-[3/5] overflow-hidden ${offsets[i]}`}>
-          <Landscape variant={c.landscape} seed={i * 17 + 5} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] group-hover:scale-105" />
+          <Landscape variant={c.landscape} sizes="(min-width: 1024px) 33vw, 100vw" seed={i * 17 + 5} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] group-hover:scale-105" />
           <div className="absolute inset-0 bg-gradient-to-b from-charcoal/55 via-transparent to-charcoal/30" />
           <div className="relative px-6 pt-10 text-center text-ivory lg:pt-14">
             <p className="text-sm">{c.label}</p>

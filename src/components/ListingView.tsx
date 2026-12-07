@@ -20,7 +20,7 @@ export function ListingView({ listing }: { listing: SampleListing }) {
         <SampleBanner />
       </div>
       <section className="relative isolate overflow-hidden bg-charcoal pt-16 pb-14 text-ivory">
-        <Landscape variant={listing.landscape} className="absolute inset-0 -z-10 h-full w-full opacity-55" />
+        <Landscape variant={listing.landscape} className="absolute inset-0 -z-10 h-full w-full opacity-75" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-charcoal to-charcoal/30" />
         <Container>
           <p className="eyebrow text-ivory/80">{listing.kind === "trip" ? "Trip" : "Experience"} · {listing.duration}</p>

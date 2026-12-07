@@ -37,12 +37,12 @@ export function PageHero({ page }: { page: ContentPage }) {
   return (
     <section className="relative">
       <ParallaxScene className="relative h-[78svh] min-h-[520px] overflow-hidden">
-        <Landscape variant={page.landscape} parallax seed={page.path.length * 3} className="absolute inset-0 h-full w-full" />
-        <div className="absolute inset-0 bg-gradient-to-t from-charcoal/70 via-charcoal/5 to-ivory/30" />
+        <Landscape variant={page.landscape} parallax preload seed={page.path.length * 3} className="absolute inset-0 h-full w-full" />
+        <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/35 via-45% to-transparent" />
         <Container className="relative flex h-full flex-col justify-end pb-12 lg:pb-16">
           <Breadcrumbs path={page.path} light />
           {page.eyebrow && <p className="eyebrow mt-6 text-ivory/90">{page.eyebrow}</p>}
-          <RevealHeading as="h1" text={page.title} emphasis={page.emphasis} className="mt-3 max-w-6xl text-[clamp(3rem,9vw,9rem)] text-ivory" />
+          <RevealHeading as="h1" text={page.title} emphasis={page.emphasis} className="mt-3 max-w-6xl text-[clamp(3rem,9vw,9rem)] text-ivory [text-shadow:0_2px_24px_rgba(30,28,26,0.5)]" />
         </Container>
       </ParallaxScene>
       <Container className="grid gap-10 py-14 lg:grid-cols-12 lg:py-20">
@@ -129,7 +129,7 @@ export function JourneyCard({ j }: { j: Journey }) {
   return (
     <article className="group flex h-full flex-col bg-ivory">
       <div className="relative aspect-[4/3] overflow-hidden">
-        <Landscape variant={j.landscape} seed={j.id.length * 7} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] group-hover:scale-105" />
+        <Landscape variant={j.landscape} sizes="(min-width: 1024px) 33vw, 100vw" seed={j.id.length * 7} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] group-hover:scale-105" />
       </div>
       <div className="flex flex-1 flex-col p-6">
         <p className="eyebrow text-ink-soft">{j.length} · Indicative itinerary</p>

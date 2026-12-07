@@ -61,7 +61,7 @@ export default function Home() {
     <>
       {/* 1 · Cover */}
       <ParallaxScene className="relative h-[100svh] min-h-[640px] overflow-hidden">
-        <Landscape variant="savannah" parallax seed={11} className="absolute inset-0 h-full w-full" />
+        <Landscape variant="savannah" parallax preload seed={11} className="absolute inset-0 h-full w-full" />
         <div className="absolute inset-0 bg-gradient-to-b from-transparent from-25% via-charcoal/50 via-55% to-charcoal/85" />
         <Container className="relative flex h-full flex-col justify-end pb-14 lg:pb-20">
           <RevealHeading
@@ -134,7 +134,7 @@ export default function Home() {
             {MARKETS.map((m, i) => (
               <li key={m.href} className={`w-[62vw] shrink-0 sm:w-auto ${i % 2 ? "sm:mt-16" : ""}`}>
                 <Link href={m.href} className="group relative block aspect-[3/4.4] overflow-hidden">
-                  <Landscape variant={m.landscape} seed={i * 9 + 4} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] group-hover:scale-105" />
+                  <Landscape variant={m.landscape} sizes="(min-width: 1024px) 20vw, 50vw" seed={i * 9 + 4} className="absolute inset-0 h-full w-full transition-transform duration-[1.2s] group-hover:scale-105" />
                   <div className="absolute inset-0 bg-gradient-to-t from-charcoal/70 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-5 text-ivory">
                     <p className="display text-4xl">{m.name}</p>
@@ -157,7 +157,7 @@ export default function Home() {
 
       {/* 4 · Great Migration now */}
       <section aria-label="The Great Migration" className="relative overflow-hidden bg-charcoal text-ivory">
-        <Landscape variant="river" seed={21} className="absolute inset-0 h-full w-full opacity-45" />
+        <Landscape variant="river" seed={21} className="absolute inset-0 h-full w-full opacity-60" />
         <Container className="relative grid gap-10 py-24 lg:grid-cols-2 lg:py-32">
           <div>
             <p className="eyebrow text-ivory/80">The Great Migration</p>
