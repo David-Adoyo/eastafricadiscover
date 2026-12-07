@@ -32,6 +32,7 @@ export function SiteHeader({ brand, mega }: { brand: string; mega: MegaGroup[] }
     { href: "/celebrate/", label: "Celebrate" },
     { href: "/great-migration/", label: "Great Migration" },
     { href: "/guides/", label: "Guides" },
+    { href: "/partners/", label: "For partners" },
   ];
   const isSolid = solid || open !== null;
 

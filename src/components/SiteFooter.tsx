@@ -43,7 +43,18 @@ const cols: { title: string; links: [string, string][] }[] = [
       ["/about/editorial-standards/", "Editorial standards"],
       ["/about/how-we-make-money/", "How we make money"],
       ["/about/responsible-travel/", "Responsible travel"],
-      ["/become-a-partner/", "Become a partner"],
+      ["/how-it-works/", "How it works"],
+      ["/contact/", "Contact"],
+    ],
+  },
+  {
+    title: "Partners",
+    links: [
+      ["/partners/", "Partner with us"],
+      ["/partners/register/", "Register your business"],
+      ["/partners/commission/", "Commission & payouts"],
+      ["/partners/grow/", "Grow with us"],
+      ["/partners/dashboard-preview/", "Partner dashboard"],
     ],
   },
 ];
@@ -56,7 +67,7 @@ export function SiteFooter() {
         <p className="display max-w-4xl text-4xl sm:text-6xl lg:text-7xl">
           The <em>considered</em> way to experience East Africa.
         </p>
-        <div className="mt-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           {cols.map((c) => (
             <nav key={c.title} aria-label={c.title}>
               <p className="eyebrow text-ink-soft">{c.title}</p>

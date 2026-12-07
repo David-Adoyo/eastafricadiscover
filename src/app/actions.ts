@@ -2,6 +2,7 @@
 
 import { headers } from "next/headers";
 import { z } from "zod";
+import { commission } from "@/config/site";
 import { rateLimited, storeLead } from "@/lib/leads";
 import { newsletterSchema, partnerSchema, tripRequestSchema } from "@/lib/schemas";
 
@@ -37,6 +38,7 @@ async function handle<T extends z.ZodTypeAny>(
   schema: T,
   table: Parameters<typeof storeLead>[0],
   fd: FormData,
+  extra: Record<string, unknown> = {},
 ): Promise<FormState> {
   const blocked = await guard(fd);
   if (blocked) return blocked;
@@ -46,7 +48,7 @@ async function handle<T extends z.ZodTypeAny>(
   if (!parsed.success) {
     return { status: "error", message: "Please check the highlighted fields.", fieldErrors: z.flattenError(parsed.error).fieldErrors as Record<string, string[]> };
   }
-  const result = await storeLead(table, { ...(parsed.data as object), submitted_at: new Date().toISOString() });
+  const result = await storeLead(table, { ...(parsed.data as object), ...extra, submitted_at: new Date().toISOString() });
   if (result.stored) return { status: "stored", reference: result.reference };
   return {
     status: "not-stored",
@@ -59,7 +61,8 @@ export async function submitTripRequest(_: FormState, fd: FormData) {
   return handle(tripRequestSchema, "trip_requests", fd);
 }
 export async function submitPartnerApplication(_: FormState, fd: FormData) {
-  return handle(partnerSchema, "provider_applications", fd);
+  // Record the commission rate the partner accepted at the time of applying.
+  return handle(partnerSchema, "provider_applications", fd, { commissionPercent: commission.percent });
 }
 export async function submitNewsletter(_: FormState, fd: FormData) {
   return handle(newsletterSchema, "newsletter_signups", fd);

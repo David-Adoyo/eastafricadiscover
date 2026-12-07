@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   env: { CONTENT_BUILD_DATE: new Date().toISOString() },
   /* config options here */
   trailingSlash: true,
+  async redirects() {
+    return [{ source: "/become-a-partner", destination: "/partners/", permanent: true }];
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

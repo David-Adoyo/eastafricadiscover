@@ -13,3 +13,7 @@
 | A9 | Bookings and payments are disabled (`paymentsMode: sandbox`). No PSP account has been created. | Owner to approve |
 | A10 | Legal pages are outlines marked "awaiting counsel review" and not in force. | Counsel required |
 | A11 | Not deployed. No Vercel project has been created or modified. | Owner to approve |
+| A12 | **Commission:** owner confirmed 12% (2026-12-07), calculated on the partner's stated price and excluding government pass-through fees (park/conservancy fees, permits, levies, mandatory insurance) — consistent with the existing "How we make money" policy. Not added to the traveller's price. Configurable via `DEFAULT_COMMISSION`. | Owner confirmed |
+| A13 | Proposed commission rules shown to partners that the owner should confirm: commission only on confirmed platform-attributed bookings; proportional refund of commission on refunded cancellations; commission only on retained cancellation fees; platform-sold extras commissioned, on-the-ground extras not; rate changes announced in advance and never retroactive. | Owner to confirm |
+| A14 | Payout timing, deposit schedule, payment-processing and FX costs, attribution rules and partner agreement text are not yet defined; pages say so. | Owner/counsel |
+| A15 | Partner "registration" is an application until Supabase Auth is connected; real partner accounts and the live dashboard need the database (dashboard is a SAMPLE preview). | Owner to approve Supabase |

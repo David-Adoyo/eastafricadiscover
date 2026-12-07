@@ -255,12 +255,13 @@ export const aboutPages: ContentPage[] = [
     landscape: "savannah",
     blocks: [
       { type: "bullets", heading: "Where our revenue comes from", items: [
-        "Commission on completed, platform-attributed bookings (rates under review during pre-launch)",
+        "A flat 12% commission paid by providers on confirmed, platform-attributed bookings — calculated on the provider's stated price, excluding government fees, and never added to what you pay",
         "Optional provider subscription plans for extra tools",
         "Clearly labelled sponsored placements",
         "An optional bespoke design fee, credited against your booking (if introduced, always shown up front)",
       ] },
       { type: "bullets", heading: "What we never do", items: ["Mark up park fees, permits or government insurance", "Hide fees until checkout", "Sell rankings or disguise advertising as editorial"] },
+      { type: "callout", tone: "info", title: "For partners", body: "Full commission and payout terms for safari companies and guides are published on our partner pages at /partners/commission/." },
     ],
     schemaType: "AboutPage",
     sources: ABOUT_SOURCES,

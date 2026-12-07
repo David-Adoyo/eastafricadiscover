@@ -120,6 +120,9 @@ export function ListingView({ listing }: { listing: SampleListing }) {
               <p className="eyebrow text-ink-soft">Price</p>
               <p className="display mt-2 text-3xl">On request</p>
               <p className="mt-1 text-xs text-ink-soft">{listing.priceFrom.basis}</p>
+              <p className="mt-3 text-xs text-ink-soft">
+                Prices are set by the provider. Our commission is paid by the provider and is never added to what you pay.
+              </p>
               <p className="mt-5 text-sm">
                 <span className="font-semibold">Booking:</span> {listing.bookingMethod}
               </p>

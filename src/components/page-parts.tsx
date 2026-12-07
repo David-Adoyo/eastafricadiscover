@@ -432,11 +432,11 @@ export function BlockView({ block }: { block: Block }) {
   }
 }
 
-export function Faqs({ faqs }: { faqs: { q: string; a: string }[] }) {
+export function Faqs({ faqs, heading = "Questions travellers ask" }: { faqs: { q: string; a: string }[]; heading?: string }) {
   return (
     <div className="grid gap-8 lg:grid-cols-12">
       <div className="lg:col-span-4">
-        <H2 id="faqs">Questions travellers ask</H2>
+        <H2 id="faqs">{heading}</H2>
       </div>
       <div className="lg:col-span-7 lg:col-start-6">
         {faqs.map((f) => (

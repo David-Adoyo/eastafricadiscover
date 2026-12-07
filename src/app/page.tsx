@@ -196,7 +196,7 @@ export default function Home() {
           { title: <><em>Design</em> my trip with a named trip designer…</>, href: "/design-my-trip/", counter: "Matched with vetted local providers", tone: "accent" },
           { title: <><em>Explore</em> {destinationPages.length} destinations…</>, href: "/kenya/", counter: `${destinationPages.length} destination guides across 5 markets`, tone: "image", landscape: "savannah" },
           { title: <><em>Check</em> the rules before you fly…</>, href: "/travel-info/", counter: `${facts.length} entry, insurance and permit rules tracked with sources`, tone: "muted" },
-          { title: <><em>Join</em> as a local expert…</>, href: "/become-a-partner/", counter: "Applications open for licensed providers", tone: "image", landscape: "forest" },
+          { title: <><em>Join</em> as a local expert…</>, href: "/partners/", counter: "Applications open for licensed providers", tone: "image", landscape: "forest" },
         ]}
       />
 
@@ -235,7 +235,7 @@ export default function Home() {
             <div>
               <p className="eyebrow text-ink-soft">Meet the experts</p>
               <p className="mt-3 text-lg">We are onboarding our first verified providers. Profiles appear here only once every check is complete.</p>
-              <Link href="/become-a-partner/" className="arrow-link mt-4 text-sm font-semibold">
+              <Link href="/partners/" className="arrow-link mt-4 text-sm font-semibold">
                 <Arrow className="h-4 w-4 text-ochre-deep" /> Become a partner
               </Link>
             </div>
@@ -278,7 +278,7 @@ export default function Home() {
           <p className="display max-w-3xl text-4xl sm:text-5xl">
             A local expert in Arusha, Kasese, Musanze, Stone Town or Narok? <em>Grow</em> with us.
           </p>
-          <Button href="/become-a-partner/">Apply as a partner</Button>
+          <Button href="/partners/">Apply as a partner</Button>
         </Container>
       </section>
       <p className="sr-only">{site.promise}</p>

@@ -252,11 +252,11 @@ export function DesignMyTripForm() {
             </button>
           )}
           {step < STEPS.length - 1 ? (
-            <button type="button" onClick={() => go(step + 1)} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-charcoal px-6 text-sm font-semibold text-ivory hover:bg-acacia">
+            <button key="next" type="button" onClick={() => go(step + 1)} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-charcoal px-6 text-sm font-semibold text-ivory hover:bg-acacia">
               Continue <Arrow className="h-4 w-4" />
             </button>
           ) : (
-            <button type="submit" disabled={pending} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-ochre-deep px-6 text-sm font-semibold text-ivory hover:bg-charcoal disabled:opacity-60">
+            <button key="submit" type="submit" disabled={pending} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-ochre-deep px-6 text-sm font-semibold text-ivory hover:bg-charcoal disabled:opacity-60">
               {pending ? "Sending…" : "Send my brief"} <Arrow className="h-4 w-4" />
             </button>
           )}

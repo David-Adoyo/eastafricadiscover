@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-12-07 — Partner marketplace section
+
+### Added
+- `/partners/` section: overview, multi-step registration (`/partners/register/`) for safari companies **and individual guides**, commission & payouts (`/partners/commission/`), growth playbook (`/partners/grow/`) and a SAMPLE partner dashboard preview (noindex).
+- Partners enter packages with their own prices (currency, basis, season, group size, inclusions) and see, per package, what the traveller pays, the **12% platform commission** and their payout before submitting. Government pass-through fees are entered separately and never commissioned.
+- Commission acceptance is required to register; the accepted rate is stored with each application.
+- Interactive commission calculator; worked examples; partner FAQs; ranking transparency; Essential/Growth/Premium plan outline (paid plan prices pending tokens).
+- Traveller `/how-it-works/` and `/contact/` pages; "For partners" in the header; Partners column in the footer.
+- `supabase/migrations/0002_partner_pricing.sql`: packages table, commission_rates, per-booking frozen commission and payout columns (not applied).
+
+### Changed
+- `/become-a-partner/` permanently redirects to `/partners/`.
+- "How we make money" now states the 12% commission; listings tell travellers the commission is paid by the provider and never added to their price.
+
+### Fixed
+- Multi-step forms (Design my trip, partner registration) could submit on the final "Continue" click because React reused the button element as the submit button; the buttons are now keyed separately.
+
 ## 2026-12-07 — Phase 1 build (preview)
 
 ### Added

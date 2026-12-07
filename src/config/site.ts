@@ -26,7 +26,7 @@ export const tokens: Record<string, Token> = {
   WHATSAPP_NUMBER: { key: "WHATSAPP_NUMBER", value: env("NEXT_PUBLIC_WHATSAPP_NUMBER"), note: "WhatsApp Business number." },
   EMERGENCY_LINE: { key: "EMERGENCY_LINE", value: env("NEXT_PUBLIC_EMERGENCY_LINE"), note: "24/7 in-trip emergency line." },
   PAYMENT_PROVIDER_PRIMARY: { key: "PAYMENT_PROVIDER_PRIMARY", value: env("PAYMENT_PROVIDER_PRIMARY"), note: "Chosen PSP after Phase 0 (Paystack shortlisted)." },
-  DEFAULT_COMMISSION: { key: "DEFAULT_COMMISSION", value: env("DEFAULT_COMMISSION"), note: "Default take rate (test value 12%)." },
+  DEFAULT_COMMISSION: { key: "DEFAULT_COMMISSION", value: env("DEFAULT_COMMISSION") ?? "12", note: "Platform commission (%) on partners' stated prices — owner-confirmed 12% on 2026-12-07." },
   TRAVELLER_SERVICE_FEE: { key: "TRAVELLER_SERVICE_FEE", value: env("TRAVELLER_SERVICE_FEE"), note: "0–3%, off at launch." },
   DEPOSIT_PERCENT: { key: "DEPOSIT_PERCENT", value: env("DEPOSIT_PERCENT"), note: "Default deposit percentage." },
   BALANCE_DUE_DAYS: { key: "BALANCE_DUE_DAYS", value: env("BALANCE_DUE_DAYS"), note: "Balance due days before travel." },
@@ -73,3 +73,13 @@ export type MarketSlug = (typeof markets)[number];
 
 /** Date content freshness is evaluated against (set at build time in next.config.ts). */
 export const buildDate = new Date(process.env.CONTENT_BUILD_DATE ?? "2026-12-07T00:00:00Z");
+
+/**
+ * Platform commission, confirmed by the owner (2026-12-07): 12% of the
+ * partner's stated price, excluding pass-through government charges
+ * (park/conservancy fees, permits, mandatory government insurance).
+ */
+export const commission = {
+  percent: Number(process.env.DEFAULT_COMMISSION ?? 12),
+  confirmedOn: "2026-12-07",
+} as const;

@@ -33,18 +33,56 @@ export const tripRequestSchema = z.object({
 });
 export type TripRequest = z.infer<typeof tripRequestSchema>;
 
+export const PACKAGE_TYPES = ["safari", "gorilla-trek", "chimp-trek", "mountain-trek", "beach-island", "day-experience", "transfer", "accommodation", "celebration"] as const;
+export const PRICE_BASIS = ["per-person", "per-group", "per-vehicle", "per-night"] as const;
+export const CURRENCIES = ["USD", "KES", "TZS", "UGX", "RWF", "EUR", "GBP"] as const;
+
+export const packageSchema = z.object({
+  title: z.string().trim().min(3, "Give each package a name").max(140),
+  type: z.enum(PACKAGE_TYPES),
+  markets: z.array(z.enum(MARKET_VALUES)).min(1, "Choose where each package runs"),
+  durationDays: z.coerce.number().int().min(0).max(60),
+  currency: z.enum(CURRENCIES),
+  basis: z.enum(PRICE_BASIS),
+  /** Partner's stated price, excluding government pass-through charges. */
+  price: z.coerce.number().positive("Enter your price").max(10_000_000),
+  /** Park/conservancy fees, permits, government insurance — passed through at cost, never commissioned. */
+  governmentFees: z.coerce.number().min(0).max(10_000_000).default(0),
+  season: z.string().trim().max(80).optional().default(""),
+  minGuests: z.coerce.number().int().min(1).max(100).default(1),
+  maxGuests: z.coerce.number().int().min(1).max(500).default(6),
+  inclusions: z.string().trim().max(1000).optional().default(""),
+  exclusions: z.string().trim().max(1000).optional().default(""),
+});
+export type PartnerPackage = z.infer<typeof packageSchema>;
+
+const jsonArray = (v: unknown) => {
+  if (typeof v !== "string" || !v.trim()) return [];
+  try {
+    return JSON.parse(v);
+  } catch {
+    return [];
+  }
+};
+
 export const partnerSchema = z.object({
-  legalName: z.string().trim().min(2).max(200),
+  legalName: z.string().trim().min(2, "Enter your registered or full legal name").max(200),
   tradingName: z.string().trim().max(200).optional().default(""),
-  entityType: z.enum(["company", "sole-proprietor", "community-organisation", "specialist", "celebration-professional"]),
-  contactName: z.string().trim().min(2).max(120),
+  entityType: z.enum(["company", "sole-proprietor", "individual-guide", "community-organisation", "specialist", "celebration-professional"]),
+  contactName: z.string().trim().min(2, "Enter a contact name").max(120),
   email,
   phone: z.string().trim().min(6, "Enter a phone number").max(40),
+  country: z.enum(MARKET_VALUES),
+  yearsOperating: z.coerce.number().int().min(0).max(100).optional(),
   markets: z.array(z.enum(MARKET_VALUES)).min(1, "Choose at least one market"),
   categories: z.array(z.string().max(60)).min(1, "Choose at least one category"),
+  languages: z.string().trim().max(200).optional().default(""),
   licenceNumbers: z.string().trim().max(500).optional().default(""),
   associations: z.string().trim().max(300).optional().default(""),
   website: z.string().trim().max(300).optional().default(""),
   about: z.string().trim().min(40, "Tell us a little more (at least 40 characters)").max(3000),
+  packages: z.preprocess(jsonArray, z.array(packageSchema).min(1, "Add at least one package with your price").max(20)),
+  payoutMethod: z.enum(["bank-transfer", "mobile-money", "undecided"]),
+  commissionAccepted: z.literal("on", { message: "Please accept the commission terms to continue" }),
   consent: z.literal("on", { message: "Please confirm the declaration" }),
 });

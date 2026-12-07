@@ -21,7 +21,7 @@ export default function ExpertsPage() {
             not started, so there is nothing to show yet — and we won&apos;t fill the space with invented names.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <Button href="/become-a-partner/">Apply as a provider</Button>
+            <Button href="/partners/">Apply as a provider</Button>
             <Button href="/design-my-trip/" variant="outline">
               Design my trip
             </Button>

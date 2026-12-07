@@ -14,7 +14,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: absolute("/"), priority: 1 },
     { url: absolute("/design-my-trip/"), priority: 0.8 },
-    { url: absolute("/become-a-partner/"), priority: 0.4 },
+    { url: absolute("/how-it-works/"), priority: 0.6 },
+    { url: absolute("/contact/"), priority: 0.3 },
+    { url: absolute("/partners/"), priority: 0.6 },
+    { url: absolute("/partners/register/"), priority: 0.5 },
+    { url: absolute("/partners/commission/"), priority: 0.4 },
+    { url: absolute("/partners/grow/"), priority: 0.4 },
     ...pages,
   ];
 }
