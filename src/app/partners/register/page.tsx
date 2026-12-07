@@ -3,7 +3,7 @@ import { PartnerNav } from "@/components/PartnerNav";
 import { PartnerRegistrationForm } from "@/components/forms/PartnerRegistrationForm";
 import { UtilityHero } from "@/components/UtilityHero";
 import { ArrowLink, Container } from "@/components/ui";
-import { commission } from "@/config/site";
+import { commission, leadsConfigured } from "@/config/site";
 import { utilityMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = utilityMetadata(
@@ -41,10 +41,12 @@ export default function RegisterPage() {
               <ArrowLink href="/partners/commission/">Commission & payouts</ArrowLink>
               <ArrowLink href="/about/how-we-vet-providers/">How we verify partners</ArrowLink>
             </div>
+            {!leadsConfigured && (
             <div className="mt-8 border-l-4 border-ochre bg-sand p-4 text-sm">
               <p className="font-semibold">Before launch</p>
               <p className="mt-1">Registrations are validated but not yet stored until our database is connected. You&apos;ll be told plainly when you submit.</p>
             </div>
+            )}
           </aside>
           <div>
             <PartnerRegistrationForm percent={commission.percent} />

@@ -17,3 +17,5 @@
 | A13 | Proposed commission rules shown to partners that the owner should confirm: commission only on confirmed platform-attributed bookings; proportional refund of commission on refunded cancellations; commission only on retained cancellation fees; platform-sold extras commissioned, on-the-ground extras not; rate changes announced in advance and never retroactive. | Owner to confirm |
 | A14 | Payout timing, deposit schedule, payment-processing and FX costs, attribution rules and partner agreement text are not yet defined; pages say so. | Owner/counsel |
 | A15 | Partner "registration" is an application until Supabase Auth is connected; real partner accounts and the live dashboard need the database (dashboard is a SAMPLE preview). | Owner to approve Supabase |
+| A16 | `partialPrefetching` is off so unknown URLs return HTTP 404. With it on, Next.js 16.5 streams the shell with status 200 before `notFound()` runs. Revisit if a later Next.js release fixes this. | Design choice |
+| A17 | Lead email notifications via Resend are optional and need a domain verified in Resend. No Resend domain or key has been configured for this project. | Owner to set up |

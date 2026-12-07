@@ -4,6 +4,7 @@ import { DesignMyTripForm } from "@/components/forms/DesignMyTripForm";
 import { UtilityHero } from "@/components/UtilityHero";
 import { ArrowLink, Container } from "@/components/ui";
 import { utilityMetadata } from "@/lib/seo";
+import { leadsConfigured } from "@/config/site";
 
 export const metadata: Metadata = utilityMetadata(
   "Design My Trip — A Tailor-Made East Africa Journey",
@@ -44,12 +45,14 @@ export default function DesignMyTripPage() {
                 </li>
               ))}
             </ol>
+            {!leadsConfigured && (
             <div className="mt-10 border-l-4 border-ochre bg-sand p-4 text-sm">
               <p className="font-semibold">Before launch</p>
               <p className="mt-1">
                 This is a preview. Until our database and trip-design team are live, briefs are validated but not stored or sent. We&apos;ll tell you plainly when you submit.
               </p>
             </div>
+            )}
             <div className="mt-8 flex flex-col gap-3 text-sm">
               <ArrowLink href="/about/how-we-vet-providers/">How we vet providers</ArrowLink>
               <ArrowLink href="/about/how-we-make-money/">How we make money</ArrowLink>

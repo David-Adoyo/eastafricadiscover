@@ -83,3 +83,9 @@ export const commission = {
   percent: Number(process.env.DEFAULT_COMMISSION ?? 12),
   confirmedOn: "2026-12-07",
 } as const;
+
+/** True once submissions are actually received (database or email notifications configured). */
+export const leadsConfigured = Boolean(
+  (process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY) ||
+    (process.env.RESEND_API_KEY && process.env.LEADS_NOTIFY_EMAIL && process.env.LEADS_FROM_EMAIL),
+);

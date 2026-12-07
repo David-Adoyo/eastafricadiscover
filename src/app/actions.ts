@@ -4,6 +4,7 @@ import { headers } from "next/headers";
 import { z } from "zod";
 import { commission } from "@/config/site";
 import { rateLimited, storeLead } from "@/lib/leads";
+import { newReference, notifyTeam } from "@/lib/notify";
 import { newsletterSchema, partnerSchema, tripRequestSchema } from "@/lib/schemas";
 
 export type FormState =
@@ -48,8 +49,12 @@ async function handle<T extends z.ZodTypeAny>(
   if (!parsed.success) {
     return { status: "error", message: "Please check the highlighted fields.", fieldErrors: z.flattenError(parsed.error).fieldErrors as Record<string, string[]> };
   }
-  const result = await storeLead(table, { ...(parsed.data as object), ...extra, submitted_at: new Date().toISOString() });
-  if (result.stored) return { status: "stored", reference: result.reference };
+  const row = { ...(parsed.data as object), ...extra, submitted_at: new Date().toISOString() } as Record<string, unknown>;
+  const result = await storeLead(table, row);
+  const reference = result.stored ? result.reference : newReference();
+  // Team notification by email (if configured) — also the pre-database way to receive leads.
+  const notified = await notifyTeam(table, reference, row);
+  if (result.stored || notified) return { status: "stored", reference };
   return {
     status: "not-stored",
     message:

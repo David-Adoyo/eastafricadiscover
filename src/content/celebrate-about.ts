@@ -53,7 +53,7 @@ export const celebratePages: ContentPage[] = [
     eyebrow: "Honeymoons · proposals · milestones",
     metaTitle: "Celebrate in East Africa: Honeymoons, Proposals & Weddings",
     metaDescription: "Honeymoons, proposals, vow renewals, milestone birthdays, family reunions and intimate weddings in Kenya, Tanzania, Zanzibar, Uganda and Rwanda.",
-    primaryKeyword: "safari honeymoon",
+    primaryKeyword: "celebrations in east africa",
     standfirst:
       "From a proposal beneath an acacia at sunset to a family reunion in a private safari house, East Africa is made for moments that matter. Share a brief and we'll connect you with verified celebration specialists who know how to make it personal.",
     landscape: "ocean",

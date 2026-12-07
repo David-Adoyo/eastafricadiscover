@@ -157,7 +157,7 @@ export const hubPages: ContentPage[] = [
     "uganda/",
     "Uganda Safaris",
     "Uganda",
-    { t: "Uganda Safaris: Gorillas, Chimps & Savannah", d: "Uganda safaris from vetted primate specialists: Bwindi gorillas, Kibale chimpanzees, Queen Elizabeth and Murchison Falls — permits itemised.", kw: "uganda safari" },
+    { t: "Uganda Safaris: Gorillas, Chimps & Savannah", d: "Uganda safaris from vetted primate specialists: Bwindi gorillas, Kibale chimpanzees, Queen Elizabeth and Murchison Falls — permits itemised.", kw: "uganda safari packages" },
     "A Uganda safari typically combines gorilla trekking in Bwindi, chimpanzee tracking in Kibale and savannah game viewing in Queen Elizabeth or Murchison Falls.",
     ["Uganda rewards travellers who want variety. Distances are long, so many itineraries mix road travel with domestic flights."],
     [
@@ -172,7 +172,7 @@ export const hubPages: ContentPage[] = [
     "rwanda/",
     "Rwanda Safaris",
     "Rwanda",
-    { t: "Rwanda Safaris: Gorillas, Nyungwe & Akagera", d: "Rwanda safaris from vetted specialists: gorilla trekking in Volcanoes, chimpanzees in Nyungwe and Big Five in Akagera — permits itemised.", kw: "rwanda safari" },
+    { t: "Rwanda Safaris: Gorillas, Nyungwe & Akagera", d: "Rwanda safaris from vetted specialists: gorilla trekking in Volcanoes, chimpanzees in Nyungwe and Big Five in Akagera — permits itemised.", kw: "rwanda safari packages" },
     "A Rwanda safari can be as short as two nights for gorillas in Volcanoes National Park, or a full circuit adding Nyungwe's chimpanzees, Akagera's savannah and Lake Kivu.",
     ["Short distances and good roads make Rwanda easy to combine with a Kenya or Tanzania savannah safari."],
     [
@@ -239,7 +239,7 @@ export const hubPages: ContentPage[] = [
     "honeymoon/",
     "Honeymoon Safaris",
     "Honeymoon",
-    { t: "Honeymoon Safaris: Bush and Beach in East Africa", d: "Honeymoon safaris in Kenya and Tanzania followed by Zanzibar, Diani or Lamu — intimate camps and private touches from vetted specialists.", kw: "safari honeymoon" },
+    { t: "Honeymoon Safaris: Bush and Beach in East Africa", d: "Honeymoon safaris in Kenya and Tanzania followed by Zanzibar, Diani or Lamu — intimate camps and private touches from vetted specialists.", kw: "honeymoon safari packages" },
     "The classic East African honeymoon pairs a few nights at an intimate safari camp with a week on the Indian Ocean — the Serengeti or Maasai Mara with Zanzibar, Diani or Lamu.",
     ["Tell your trip designer what would make it feel like yours: private dinners, a balloon flight, a sleep-out deck, or simply time to do nothing."],
     [{ type: "journeys", heading: "Honeymoon journeys", ids: ["honeymoon-bush-and-beach", "safari-and-zanzibar", "kenya-safari-and-coast"] }],

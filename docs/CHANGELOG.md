@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-07 — Launch readiness
+
+### Added
+- Optional email notification of every trip brief, partner application and newsletter sign-up through Resend (`src/lib/notify.ts`). It runs when `RESEND_API_KEY`, `LEADS_NOTIFY_EMAIL` and `LEADS_FROM_EMAIL` are set, so leads can be received before the database exists. A submission counts as received if either the database write or the email succeeds.
+- The "Before launch" notices on Design my trip and partner registration disappear automatically once leads are actually received (database or email configured).
+- Test suites: Vitest unit tests (commission maths, schemas, content integrity) and Playwright end-to-end tests (smoke on every route, SEO/noindex, axe accessibility, form flows, mobile overflow) on desktop and Pixel 7.
+- CI workflow (`.github/workflows/ci.yml`): lint, typecheck, unit tests, build, end-to-end tests.
+- `.env.example` documenting every environment variable.
+- `docs/LAUNCH-CHECKLIST.md` and `docs/CONTENT-GAP-REPORT.md`; regenerate the report with `npm run report:content`.
+- Security headers (CSP `frame-ancestors`/`base-uri`/`form-action`/`object-src`, HSTS, nosniff, referrer and permissions policies); `X-Powered-By` removed.
+- Brand icon (`icon.svg`) and a static Open Graph image.
+
+### Changed
+- Primary keywords made unique for the Uganda, Rwanda, honeymoon and Celebrate hubs (previously duplicated).
+
+### Fixed
+- Unknown URLs now return a real HTTP 404 instead of a 200 "soft 404" (`partialPrefetching` disabled).
+- Headline descenders were clipped by the word-reveal mask on mobile.
+
 ## 2026-12-07 — Partner marketplace section
 
 ### Added
