@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+/* Design tokens (masterplan Section 12.1) */
+@theme {
+  --color-sand: #ede6da;
+  --color-sand-deep: #e2d8c7;
+  --color-ivory: #faf7f2;
+  --color-charcoal: #1e1c1a;
+  --color-ink-soft: #4a4540;
+  --color-acacia: #2f4a3a;
+  --color-teal: #1f5560;
+  --color-ochre: #b9672f;
+  --color-ochre-deep: #94501f;
+  --color-line: #d9d0c1;
+
+  --font-display: "Fraunces Variable", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Inter Tight Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --ease-reveal: cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-acacia);
+  color: var(--color-ivory);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-teal);
+  outline-offset: 3px;
+}
+
+/* Display typography — big, tight, with italic emphasis words */
+.display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  font-weight: 380;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+}
+.display em,
+.display i {
+  font-style: italic;
+  font-weight: 340;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Word-by-word reveal (inspired by staggered line reveals) */
+.reveal-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+.reveal-word > span {
+  display: inline-block;
+  transform: translate3d(0, 105%, 0);
+  transition: transform 0.9s var(--ease-reveal);
+}
+.is-revealed .reveal-word > span {
+  transform: translate3d(0, 0, 0);
+}
+.no-js .reveal-word > span {
+  transform: none;
+}
+
+/* Parallax layers */
+.parallax-layer {
+  will-change: transform;
+  transform: translate3d(0, calc(var(--scroll, 0) * var(--depth, 0) * 1px), 0);
+}
+
+/* Prose */
+.prose-ea p {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: var(--color-ink-soft);
+}
+.prose-ea p + p {
+  margin-top: 1.1em;
+}
+.prose-ea a,
+a.text-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+}
+.prose-ea a:hover,
+a.text-link:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Horizontal scroller (snap) */
+.snap-row {
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.snap-row::-webkit-scrollbar {
+  display: none;
+}
+.snap-row > * {
+  scroll-snap-align: start;
+}
+
+/* Arrow link */
+.arrow-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+}
+.arrow-link svg {
+  transition: transform 0.3s var(--ease-reveal);
+}
+.arrow-link:hover svg {
+  transform: translateX(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-word > span {
+    transform: none !important;
+    transition: none !important;
+  }
+  .parallax-layer {
+    transform: none !important;
+  }
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

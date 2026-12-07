@@ -1,0 +1,202 @@
+import { buildDestination, SRC, type DestinationInput } from "./build";
+
+const TZ_RESPONSIBLE = [
+  "Stay on designated tracks — off-road driving is restricted in Tanzania's national parks.",
+  "Choose providers who pay guides fairly and maintain their vehicles to a high standard.",
+  "Ask permission before photographing people; agree any payment for cultural visits in advance.",
+  "Tanzania prohibits plastic carrier bags; leave them out of your luggage.",
+];
+
+const tanzania: DestinationInput[] = [
+  {
+    slug: "serengeti",
+    market: "tanzania",
+    name: "Serengeti National Park",
+    emphasis: "Serengeti",
+    region: "Northern Tanzania",
+    kind: "park",
+    landscape: "savannah",
+    priority: "P1",
+    geo: { lat: -2.33, lng: 34.83 },
+    authority: { name: "Tanzania National Parks (TANAPA)", url: "https://www.tanzaniaparks.go.tz/" },
+    primaryKeyword: "serengeti national park",
+    metaTitle: "Serengeti National Park: Regions, Migration & When to Go",
+    metaDescription:
+      "Serengeti guide by region — Northern, Central (Seronera), Western Corridor and Southern/Ndutu — with Great Migration timing and how to plan your stay.",
+    standfirst:
+      "The Serengeti is Tanzania's flagship park and the heart of the Great Migration. It is vast, so the right region for your month matters more than anything else: the south for calving early in the year, the west in early winter, and the north for Mara River crossings from around July.",
+    overview: [
+      "Serengeti National Park is managed by Tanzania National Parks (TANAPA) and is a UNESCO World Heritage Site. Together with Kenya's Maasai Mara, the Ngorongoro Conservation Area and surrounding reserves, it forms an ecosystem through which well over a million wildebeest, with zebra and gazelle, move in a broadly circular route each year.",
+      "The park's size means that game viewing differs sharply by area. Central Serengeti, around Seronera, is good year-round for resident predators. The Western Corridor follows the Grumeti River towards Lake Victoria. The far north meets the Kenyan border along the Mara River, and the southern plains run into the Ndutu area of the Ngorongoro Conservation Area.",
+      "Your provider should match camps to the expected position of the herds in your travel month and explain the uncertainty honestly — the migration responds to rainfall, not the calendar.",
+    ],
+    bestFor: ["The Great Migration", "Big-cat viewing", "Combining with Ngorongoro and Zanzibar"],
+    notIdealFor: ["Very short trips — the Serengeti rewards at least three nights and is often best reached by air"],
+    highlights: [
+      { title: "Southern Serengeti and Ndutu calving", text: "Typically from around January to March the herds gather on the short-grass plains to give birth, attracting predators." },
+      { title: "Central Serengeti (Seronera)", text: "Year-round resident wildlife and reliable predator viewing." },
+      { title: "Western Corridor and the Grumeti River", text: "Often visited by the herds around May to July, with crocodiles in the Grumeti." },
+      { title: "Northern Serengeti and the Mara River", text: "River crossings usually from around July to October, with fewer vehicles than the Kenyan side in some areas." },
+      { title: "Balloon safaris", text: "Dawn flights operate in several regions of the park." },
+    ],
+    seasons: [
+      { months: "December–March", label: "Southern plains and calving", text: "Short rains give way to calving season in the south and Ndutu area." },
+      { months: "April–May", label: "Long rains", text: "The wettest time. Quiet, green and good value; some camps close." },
+      { months: "June–July", label: "Western Corridor and moving north", text: "The herds typically move west and north." },
+      { months: "July–October", label: "Northern Serengeti", text: "Mara River crossings, dry weather, peak demand." },
+      { months: "November", label: "Moving south", text: "Short rains begin and herds start heading back south." },
+    ],
+    access:
+      "Most visitors fly from Arusha or Kilimanjaro International Airport to one of the Serengeti's airstrips, or drive via Ngorongoro (a full day). Many itineraries drive in and fly out.",
+    stay: "Three to five nights, ideally split between two regions.",
+    responsible: TZ_RESPONSIBLE,
+    nearby: ["/tanzania/ngorongoro-crater/", "/tanzania/tarangire/", "/kenya/maasai-mara/", "/zanzibar/"],
+    faqs: [
+      { q: "Which part of the Serengeti is best?", a: "It depends on the month. The south and Ndutu are usually best from around December to March, the west around May to July, the north from around July to October, and central Serengeti all year round." },
+      { q: "Is the Serengeti better than the Maasai Mara?", a: "They are two parts of the same ecosystem. The Serengeti is much larger and offers the calving season; the Mara is compact and accessible. See our Kenya vs Tanzania guide." },
+    ],
+    sources: [SRC.tanapa, SRC.unescoSerengeti, SRC.ttb],
+  },
+  {
+    slug: "ngorongoro-crater",
+    market: "tanzania",
+    name: "Ngorongoro Crater",
+    emphasis: "Ngorongoro",
+    region: "Ngorongoro Conservation Area, northern Tanzania",
+    kind: "park",
+    landscape: "crater",
+    priority: "P1",
+    geo: { lat: -3.2, lng: 35.5 },
+    authority: { name: "Ngorongoro Conservation Area Authority (NCAA)", url: "https://www.ncaa.go.tz/" },
+    primaryKeyword: "ngorongoro crater",
+    metaTitle: "Ngorongoro Crater: Visiting the Caldera & Conservation Area",
+    metaDescription:
+      "Ngorongoro Crater guide: wildlife on the caldera floor, black rhino, crater rules, the wider Conservation Area, Olduvai Gorge and where it fits your safari.",
+    standfirst:
+      "The Ngorongoro Crater is a vast, intact volcanic caldera whose floor holds a remarkable concentration of wildlife, including one of Tanzania's best chances of seeing black rhino. It lies within the Ngorongoro Conservation Area, where Maasai pastoralists live alongside wildlife.",
+    overview: [
+      "The Ngorongoro Conservation Area is managed by the Ngorongoro Conservation Area Authority and is a UNESCO World Heritage Site for both its natural and cultural values. Unlike a national park, it is a multiple-land-use area that includes Maasai communities.",
+      "Descents to the crater floor are regulated, with time limits and fees set by the NCAA. A day in the crater typically means an early descent, a picnic lunch at a designated site and an afternoon ascent.",
+      "The wider Conservation Area also includes the Olduvai Gorge, an important palaeoanthropological site, the Ndutu plains on the edge of the Serengeti, and highland forests.",
+    ],
+    bestFor: ["Concentrated wildlife viewing in a single day", "Black rhino", "First-time safari travellers on the Northern Circuit"],
+    highlights: [
+      { title: "The crater floor", text: "Lion, buffalo, elephant, hippo, hyena and large herds of plains game within the caldera walls." },
+      { title: "Black rhino", text: "The crater is one of the more reliable places in Tanzania to see them, though sightings are never guaranteed." },
+      { title: "Olduvai Gorge", text: "A museum and site associated with key discoveries in human evolution." },
+    ],
+    seasons: [
+      { months: "June–October", label: "Dry season", text: "Clear days, cold nights on the rim and busy viewing points." },
+      { months: "November–May", label: "Green season", text: "Fewer visitors; rains are often in short bursts. The crater rim can be misty." },
+    ],
+    access: "Around three to four hours by road from Arusha, usually as part of a Northern Circuit itinerary between Tarangire or Manyara and the Serengeti.",
+    stay: "One or two nights on the crater rim or in the Karatu highlands, allowing a full day on the crater floor.",
+    responsible: [...TZ_RESPONSIBLE.slice(0, 2), "Respect Maasai communities' homes and grazing land within the Conservation Area.", TZ_RESPONSIBLE[3]],
+    nearby: ["/tanzania/serengeti/", "/tanzania/tarangire/", "/tanzania/lake-manyara/"],
+    sources: [SRC.ncaa, SRC.unescoNgorongoro, SRC.ttb],
+  },
+  {
+    slug: "tarangire",
+    market: "tanzania",
+    name: "Tarangire National Park",
+    emphasis: "Tarangire",
+    region: "Manyara Region, northern Tanzania",
+    kind: "park",
+    landscape: "savannah",
+    priority: "P1",
+    geo: { lat: -4.0, lng: 36.0 },
+    authority: { name: "Tanzania National Parks (TANAPA)", url: "https://www.tanzaniaparks.go.tz/" },
+    primaryKeyword: "tarangire national park",
+    metaTitle: "Tarangire National Park: Baobabs & Dry-Season Elephants",
+    metaDescription:
+      "Tarangire guide: large dry-season elephant herds, ancient baobabs, the Tarangire River and why it is the ideal first stop on Tanzania's Northern Circuit.",
+    standfirst:
+      "Tarangire is known for its giant baobab trees and, in the dry season, some of the largest elephant gatherings in northern Tanzania as animals concentrate along the Tarangire River. It is a natural first stop from Arusha.",
+    overview: [
+      "Managed by TANAPA, Tarangire National Park is part of a wider ecosystem in which wildlife disperses widely in the rains and returns to the permanent Tarangire River in the dry months.",
+      "Beyond elephants, look for lion, leopard, large herds of zebra and wildebeest in season, and a rich birdlife. Private concessions and wildlife management areas on the park's edges may offer walking and night drives where permitted.",
+    ],
+    bestFor: ["Elephants", "Shorter Northern Circuit safaris", "Photographers who love baobab landscapes"],
+    highlights: [
+      { title: "Dry-season elephant herds", text: "Usually from around July to October along the Tarangire River." },
+      { title: "Baobab landscapes", text: "Ancient trees that make the park instantly recognisable." },
+      { title: "Silale swamp", text: "A wetland that attracts wildlife and birds." },
+    ],
+    seasons: [
+      { months: "June–October", label: "Dry season", text: "Peak game viewing as wildlife concentrates by the river." },
+      { months: "November–May", label: "Green season", text: "Wildlife disperses; excellent birding and fewer visitors." },
+    ],
+    access: "Around two to three hours by road from Arusha.",
+    stay: "Two nights.",
+    responsible: TZ_RESPONSIBLE,
+    nearby: ["/tanzania/lake-manyara/", "/tanzania/ngorongoro-crater/", "/tanzania/arusha/"],
+    sources: [SRC.tanapa, SRC.ttb],
+  },
+  {
+    slug: "lake-manyara",
+    market: "tanzania",
+    name: "Lake Manyara National Park",
+    emphasis: "Manyara",
+    region: "Manyara Region, northern Tanzania",
+    kind: "park",
+    landscape: "lake",
+    priority: "P1",
+    geo: { lat: -3.6, lng: 35.8 },
+    authority: { name: "Tanzania National Parks (TANAPA)", url: "https://www.tanzaniaparks.go.tz/" },
+    primaryKeyword: "lake manyara national park",
+    metaTitle: "Lake Manyara National Park: Forest, Escarpment & Lake",
+    metaDescription:
+      "Lake Manyara guide: groundwater forest, the Rift Valley escarpment, birdlife and how it fits between Tarangire and Ngorongoro.",
+    standfirst:
+      "Lake Manyara is a compact park beneath the Great Rift Valley escarpment, with groundwater forest, open floodplains and a shallow alkaline lake. It fits easily into a Northern Circuit itinerary between Tarangire and Ngorongoro.",
+    overview: [
+      "Managed by TANAPA, the park packs varied habitats into a small area. The groundwater forest near the entrance holds baboons and blue monkeys; elephants and buffalo move along the lakeshore, and the lake supports water birds.",
+      "Manyara has a reputation for tree-climbing lions. They are seen occasionally rather than reliably — treat any sighting as a bonus.",
+    ],
+    bestFor: ["Half-day or full-day visits on the Northern Circuit", "Birdwatchers"],
+    highlights: [
+      { title: "Groundwater forest", text: "A rare forest habitat fed by springs from the escarpment." },
+      { title: "Rift Valley escarpment views", text: "Dramatic views from lodges along the rim." },
+      { title: "Lakeshore birdlife", text: "Pelicans, storks and — depending on conditions — flamingos." },
+    ],
+    access: "Around two hours by road from Arusha.",
+    stay: "Usually a half or full day en route, with an overnight in the Karatu highlands or on the escarpment.",
+    responsible: TZ_RESPONSIBLE,
+    nearby: ["/tanzania/tarangire/", "/tanzania/ngorongoro-crater/"],
+    sources: [SRC.tanapa, SRC.ttb],
+  },
+  {
+    slug: "arusha",
+    market: "tanzania",
+    name: "Arusha",
+    emphasis: "Arusha",
+    region: "Arusha Region, northern Tanzania",
+    kind: "city",
+    landscape: "volcano",
+    priority: "P1",
+    geo: { lat: -3.37, lng: 36.68 },
+    primaryKeyword: "arusha tanzania",
+    metaTitle: "Arusha: Gateway to Tanzania's Northern Circuit",
+    metaDescription:
+      "Arusha guide: arriving at Kilimanjaro International Airport, Arusha National Park and Mount Meru, coffee farms and how to start your Tanzania safari well.",
+    standfirst:
+      "Arusha is the starting point for most northern Tanzania safaris and Kilimanjaro climbs. Set beneath Mount Meru, it is a good place for a restful first night after a long flight, with coffee farms, markets and Arusha National Park nearby.",
+    overview: [
+      "International visitors usually arrive at Kilimanjaro International Airport (JRO), roughly an hour's drive from Arusha. Smaller flights to the parks leave from Arusha Airport.",
+      "Arusha National Park, managed by TANAPA, protects the slopes of Mount Meru, the Momella lakes and the Ngurdoto Crater. It offers walking safaris and canoeing where permitted, and is a pleasant first or last-day excursion.",
+    ],
+    bestFor: ["Arrival and departure nights", "Pre-climb acclimatisation"],
+    highlights: [
+      { title: "Arusha National Park", text: "Colobus monkeys, giraffe and views of Meru and Kilimanjaro." },
+      { title: "Coffee farm visits", text: "Learn how Tanzanian coffee is grown and processed." },
+      { title: "Mount Meru", text: "A multi-day climb that also works as acclimatisation for Kilimanjaro." },
+    ],
+    access: "Kilimanjaro International Airport (JRO) is about an hour away by road.",
+    stay: "One night on arrival; more if you plan to climb Mount Meru.",
+    responsible: ["Book transfers through your provider.", "Support community-owned coffee and craft cooperatives where possible."],
+    nearby: ["/tanzania/tarangire/", "/kilimanjaro/", "/tanzania/ngorongoro-crater/"],
+    sources: [SRC.tanapa, SRC.ttb],
+  },
+];
+
+export const tanzaniaDestinations = tanzania.map(buildDestination);
